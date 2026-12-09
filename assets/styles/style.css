@@ -22,14 +22,18 @@ body {
   justify-content: space-between;
   align-items: center;
   background-color: #7A3E1D;
-  padding: 1rem 2rem;
+  padding: 0 2rem;
+  height: 120px;
   flex-wrap: wrap;
+  position: relative;
+  z-index: 1000;
 }
 
 .logo {
-  height: 150px;
+  height: 145px;
   width: auto;
   object-fit: contain;
+  display: block;
 }
 
 .nav-links {
