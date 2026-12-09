@@ -27,8 +27,9 @@ body {
 }
 
 .logo {
-  height: 100px;
+  height: 130px;
   width: auto;
+  object-fit: contain;
 }
 
 .nav-links {
@@ -250,9 +251,11 @@ footer {
     max-width: 90%;
   }
 
-  .logo {
-    height: 80px;
-  }
+.logo {
+  height: 105px;
+  width: auto;
+  object-fit: contain;
+}
 }
 
 
