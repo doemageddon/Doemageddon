@@ -830,3 +830,23 @@ body.modal-open { overflow: hidden; }
   }
 }
 
+
+.registration-closed {
+  max-width: 750px;
+  margin: 2rem auto;
+  padding: 2rem;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.9);
+  border: 3px solid #ff6600;
+  border-radius: 12px;
+}
+
+.registration-closed h2 {
+  color: #ff6600;
+  font-size: 2.5rem;
+}
+
+/* Hide registration forms */
+.registration-columns {
+  display: none;
+}
